@@ -54,3 +54,20 @@ export const deleteDataAtom = atom(null, async (get, set, id: number) => {
     console.error(error)
   }
 })
+
+
+export const addImageAtom = atom(null, async (get, set, value: { id: number; formdata: FormData }) => {
+  try {
+    await axios.post(api + '/' + value.id + '/images', value.formdata)
+  } catch (error) {
+    console.error(error)
+  }
+})
+
+export const deleteImageAtom = atom(null, async (get, set, imageId: number) => {
+  try {
+    await axios.delete(api + '/images/' + imageId)
+  } catch (error) {
+    console.error(error)
+  }
+})

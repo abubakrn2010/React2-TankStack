@@ -4,9 +4,9 @@ const Layout = () => {
   return (
     <div>
       <nav className="flex gap-6 items-center p-5">
-        <Link to="/"><h1>Products</h1></Link>
-        <Link to="/about"><h1>Users</h1></Link>
-        <Link to="/info"><h1>Info</h1></Link>
+        <Link to="/"><h1>Redux</h1></Link>
+        <Link to="/Zustan"><h1>Zustan</h1></Link>
+        <Link to="/Jotai"><h1>Jotai</h1></Link>
       </nav>
 
       <Outlet />
