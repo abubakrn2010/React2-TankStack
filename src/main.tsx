@@ -4,17 +4,15 @@ import './index.css'
 import 'antd/dist/reset.css'
 import App from './App'
 import { Provider } from 'react-redux'
-import { store2 } from './Store/StoreRa'
-
-
-// https://github.com/Tol1bjon/React22_exam
+import { store } from './Store/Radux'
 
 
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-  <Provider store={store2}>
+    <Provider store={store}>
       <App />
-    </Provider>
+      </Provider>
+    
   </StrictMode>,
 )

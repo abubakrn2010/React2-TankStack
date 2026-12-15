@@ -3,9 +3,8 @@ import { createBrowserRouter } from 'react-router'
 import { RouterProvider } from 'react-router/dom'
 import Layout from './Layout'
 
-const ReduxA = lazy(() => import('./ReduxA'))
-const Zustan = lazy(() => import('./Zustan'))
-const Jotai = lazy(() => import('./Jotai'))
+const ALl = lazy(() => import('./All'))
+
 
 const App = () => {
   const router = createBrowserRouter([
@@ -15,15 +14,7 @@ const App = () => {
       children: [
         {
           index: true,
-          element: <ReduxA />
-        },
-        {
-          path: 'Zustan',
-          element: <Zustan />
-        },
-        {
-          path: 'Jotai',
-          element: <Jotai />
+          element: <ALl />
         }
       ]
     },
