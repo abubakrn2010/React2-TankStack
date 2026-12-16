@@ -16,7 +16,7 @@ const ReduxA = () => {
     })
 
     if (loader.current) {
-      observer.observe(loader.current)
+      observer.observe(loader.current)gj
     }
 
     return () => observer.disconnect()
