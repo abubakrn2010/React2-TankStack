@@ -1,5 +1,4 @@
-
-export interface Todo {
+export type Todo = {
   id: number
   name: string
   description: string
@@ -9,9 +8,4 @@ export interface Todo {
     id: number
     url: string
   }[]
-}
-
-export interface User {
-  id: number
-  name: string
 }
